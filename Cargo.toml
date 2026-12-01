@@ -1,0 +1,49 @@
+[package]
+name = "finitum-automata"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["Zuhal Karadavut <94466074+zuhalsicim@users.noreply.github.com>"]
+repository = "https://github.com/Scientia-finita/automata"
+description = "Bit-packed 64-cell-per-word elementary, second-order reversible, and Margolus block lattice-gas automata with exact finitary thermodynamics."
+
+[lib]
+name = "finitum_automata"
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "finitum_automata_bench"
+path = "src/bin/finitum_automata_bench.rs"
+
+[features]
+default = []
+python = ["dep:pyo3"]
+
+[dependencies]
+pyo3 = { version = "0.24", features = ["extension-module", "abi3-py313"], optional = true }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = "allow"
+must_use_candidate = "allow"
+cast_precision_loss = "allow"
+
+[profile.dev]
+debug = 0
+strip = "debuginfo"
+
+[profile.test]
+debug = 0
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

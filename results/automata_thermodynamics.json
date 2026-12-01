@@ -1,0 +1,361 @@
+{
+  "payload": {
+    "causal_light_cones": [
+      {
+        "elapsed_ms": 2.6286,
+        "final_hamming_divergence": 1250,
+        "final_left_speed_cells_per_step": 0.259277,
+        "final_right_speed_cells_per_step": 1.0,
+        "light_cone_violations": 0,
+        "max_left_speed_cells_per_step": 1.0,
+        "max_right_speed_cells_per_step": 1.0,
+        "num_cells": 8192,
+        "rule": 30,
+        "steps": 2048
+      },
+      {
+        "elapsed_ms": 1.3314,
+        "final_hamming_divergence": 398,
+        "final_left_speed_cells_per_step": 0.445801,
+        "final_right_speed_cells_per_step": 0.0,
+        "light_cone_violations": 0,
+        "max_left_speed_cells_per_step": 1.0,
+        "max_right_speed_cells_per_step": 1.0,
+        "num_cells": 8192,
+        "rule": 110,
+        "steps": 2048
+      }
+    ],
+    "elementary_swar_benchmark": {
+      "general_minterm_rule73_elapsed_ms": 22.5897,
+      "general_minterm_rule73_gcells_per_sec": 58.022904,
+      "num_cells": 65536,
+      "rule30_oeis_a051023_first_20": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "rule30_scalar_elapsed_ms": 146.3788,
+      "rule30_scalar_gcells_per_sec": 0.179086,
+      "rule30_swar_elapsed_ms": 7.1973,
+      "rule30_swar_gcells_per_sec": 182.112737,
+      "scalar_steps": 400,
+      "swar_speedup_over_scalar": 1016.900782,
+      "swar_steps": 20000,
+      "swar_words": 1024
+    },
+    "hardware": {
+      "arch": "x86_64",
+      "cpu_model": "AMD Ryzen 7 5800HS with Radeon Graphics",
+      "crate_version": "0.1.0",
+      "logical_cores": 16,
+      "os": "windows",
+      "rustc_version": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+      "unsafe_code_policy": "forbid",
+      "word_bits": 64
+    },
+    "landauer_bit_erasure_audit": {
+      "audit_elapsed_ms": 13.1812,
+      "boltzmann_constant_j_per_k": 1.380649e-23,
+      "systems": [
+        {
+          "bits_erased_per_step": 0.0,
+          "image_states": 65536,
+          "in_degree_collisions": 0,
+          "initial_ensemble_shannon_bits": 16.0,
+          "is_bijective": true,
+          "landauer_min_zeptojoules_per_step_at_300k": 0.0,
+          "max_in_degree": 1,
+          "post_step_ensemble_shannon_bits": 16.0,
+          "state_bits": 16,
+          "system_name": "Elementary Rule 204 (16-cell ring)",
+          "total_states": 65536
+        },
+        {
+          "bits_erased_per_step": 0.0,
+          "image_states": 65536,
+          "in_degree_collisions": 0,
+          "initial_ensemble_shannon_bits": 16.0,
+          "is_bijective": true,
+          "landauer_min_zeptojoules_per_step_at_300k": 0.0,
+          "max_in_degree": 1,
+          "post_step_ensemble_shannon_bits": 16.0,
+          "state_bits": 16,
+          "system_name": "Elementary Rule 170 (16-cell ring)",
+          "total_states": 65536
+        },
+        {
+          "bits_erased_per_step": 0.0,
+          "image_states": 65536,
+          "in_degree_collisions": 0,
+          "initial_ensemble_shannon_bits": 16.0,
+          "is_bijective": true,
+          "landauer_min_zeptojoules_per_step_at_300k": 0.0,
+          "max_in_degree": 1,
+          "post_step_ensemble_shannon_bits": 16.0,
+          "state_bits": 16,
+          "system_name": "Reversible Second-Order Rule 30R (8-cell ring, 16 phase bits)",
+          "total_states": 65536
+        },
+        {
+          "bits_erased_per_step": 0.0,
+          "image_states": 65536,
+          "in_degree_collisions": 0,
+          "initial_ensemble_shannon_bits": 16.0,
+          "is_bijective": true,
+          "landauer_min_zeptojoules_per_step_at_300k": 0.0,
+          "max_in_degree": 1,
+          "post_step_ensemble_shannon_bits": 16.0,
+          "state_bits": 16,
+          "system_name": "Reversible Second-Order Rule 110R (8-cell ring, 16 phase bits)",
+          "total_states": 65536
+        },
+        {
+          "bits_erased_per_step": 0.0,
+          "image_states": 65536,
+          "in_degree_collisions": 0,
+          "initial_ensemble_shannon_bits": 16.0,
+          "is_bijective": true,
+          "landauer_min_zeptojoules_per_step_at_300k": 0.0,
+          "max_in_degree": 1,
+          "post_step_ensemble_shannon_bits": 16.0,
+          "state_bits": 16,
+          "system_name": "Reversible 2D Margolus HppGas (4x4 torus, 16 bits)",
+          "total_states": 65536
+        },
+        {
+          "bits_erased_per_step": 0.0,
+          "image_states": 65536,
+          "in_degree_collisions": 0,
+          "initial_ensemble_shannon_bits": 16.0,
+          "is_bijective": true,
+          "landauer_min_zeptojoules_per_step_at_300k": 0.0,
+          "max_in_degree": 1,
+          "post_step_ensemble_shannon_bits": 16.0,
+          "state_bits": 16,
+          "system_name": "Reversible 2D Margolus Critters (4x4 torus, 16 bits)",
+          "total_states": 65536
+        },
+        {
+          "bits_erased_per_step": 0.07132,
+          "image_states": 63199,
+          "in_degree_collisions": 2337,
+          "initial_ensemble_shannon_bits": 16.0,
+          "is_bijective": false,
+          "landauer_min_zeptojoules_per_step_at_300k": 0.204757,
+          "max_in_degree": 2,
+          "post_step_ensemble_shannon_bits": 15.92868,
+          "state_bits": 16,
+          "system_name": "Elementary Rule 30 (16-cell ring)",
+          "total_states": 65536
+        },
+        {
+          "bits_erased_per_step": 1.728128,
+          "image_states": 27994,
+          "in_degree_collisions": 37542,
+          "initial_ensemble_shannon_bits": 16.0,
+          "is_bijective": false,
+          "landauer_min_zeptojoules_per_step_at_300k": 4.96142,
+          "max_in_degree": 90,
+          "post_step_ensemble_shannon_bits": 14.271872,
+          "state_bits": 16,
+          "system_name": "Elementary Rule 110 (16-cell ring)",
+          "total_states": 65536
+        },
+        {
+          "bits_erased_per_step": 2.0,
+          "image_states": 16384,
+          "in_degree_collisions": 49152,
+          "initial_ensemble_shannon_bits": 16.0,
+          "is_bijective": false,
+          "landauer_min_zeptojoules_per_step_at_300k": 5.741958,
+          "max_in_degree": 4,
+          "post_step_ensemble_shannon_bits": 14.0,
+          "state_bits": 16,
+          "system_name": "Elementary Rule 90 (16-cell ring)",
+          "total_states": 65536
+        },
+        {
+          "bits_erased_per_step": 16.0,
+          "image_states": 1,
+          "in_degree_collisions": 65535,
+          "initial_ensemble_shannon_bits": 16.0,
+          "is_bijective": false,
+          "landauer_min_zeptojoules_per_step_at_300k": 45.935662,
+          "max_in_degree": 65536,
+          "post_step_ensemble_shannon_bits": 0.0,
+          "state_bits": 16,
+          "system_name": "Elementary Rule 0 (16-cell ring)",
+          "total_states": 65536
+        }
+      ],
+      "temperature_k": 300.0,
+      "zeptojoules_per_bit_at_300k": 2.870979
+    },
+    "margolus_2d_loschmidt_expansion": {
+      "density_wave_slab_outer_wing_particles_after_32_steps": 1250,
+      "entropy_trajectory": [
+        {
+          "boltzmann_bits_per_macrocell": 29.941534,
+          "left_chamber_particles": 8258,
+          "micro_information_lost_bits": 0.0,
+          "right_chamber_particles": 0,
+          "shannon_bits_per_macrocell": 31.600932,
+          "step": 0,
+          "total_particles": 8258
+        },
+        {
+          "boltzmann_bits_per_macrocell": 33.086824,
+          "left_chamber_particles": 7798,
+          "micro_information_lost_bits": 0.0,
+          "right_chamber_particles": 460,
+          "shannon_bits_per_macrocell": 35.064166,
+          "step": 6,
+          "total_particles": 8258
+        },
+        {
+          "boltzmann_bits_per_macrocell": 35.638339,
+          "left_chamber_particles": 7324,
+          "micro_information_lost_bits": 0.0,
+          "right_chamber_particles": 934,
+          "shannon_bits_per_macrocell": 37.812297,
+          "step": 12,
+          "total_particles": 8258
+        },
+        {
+          "boltzmann_bits_per_macrocell": 38.606428,
+          "left_chamber_particles": 6837,
+          "micro_information_lost_bits": 0.0,
+          "right_chamber_particles": 1421,
+          "shannon_bits_per_macrocell": 41.09529,
+          "step": 18,
+          "total_particles": 8258
+        },
+        {
+          "boltzmann_bits_per_macrocell": 41.292105,
+          "left_chamber_particles": 6375,
+          "micro_information_lost_bits": 0.0,
+          "right_chamber_particles": 1883,
+          "shannon_bits_per_macrocell": 43.979887,
+          "step": 24,
+          "total_particles": 8258
+        },
+        {
+          "boltzmann_bits_per_macrocell": 44.385414,
+          "left_chamber_particles": 5904,
+          "micro_information_lost_bits": 0.0,
+          "right_chamber_particles": 2354,
+          "shannon_bits_per_macrocell": 47.390517,
+          "step": 30,
+          "total_particles": 8258
+        },
+        {
+          "boltzmann_bits_per_macrocell": 45.808252,
+          "left_chamber_particles": 5380,
+          "micro_information_lost_bits": 0.0,
+          "right_chamber_particles": 2878,
+          "shannon_bits_per_macrocell": 48.857022,
+          "step": 36,
+          "total_particles": 8258
+        },
+        {
+          "boltzmann_bits_per_macrocell": 46.216004,
+          "left_chamber_particles": 4891,
+          "micro_information_lost_bits": 0.0,
+          "right_chamber_particles": 3367,
+          "shannon_bits_per_macrocell": 49.274642,
+          "step": 42,
+          "total_particles": 8258
+        },
+        {
+          "boltzmann_bits_per_macrocell": 46.487154,
+          "left_chamber_particles": 4405,
+          "micro_information_lost_bits": 0.0,
+          "right_chamber_particles": 3853,
+          "shannon_bits_per_macrocell": 49.55331,
+          "step": 48,
+          "total_particles": 8258
+        }
+      ],
+      "equilibrium_boltzmann_bits_per_macrocell": 46.487154,
+      "equilibrium_shannon_bits_per_macrocell": 49.55331,
+      "forward_steps": 48,
+      "initial_boltzmann_bits_per_macrocell": 29.941534,
+      "initial_shannon_bits_per_macrocell": 31.600932,
+      "loschmidt_experiment_elapsed_ms": 1.2662,
+      "macrocell_shape": [
+        8,
+        8
+      ],
+      "micro_information_lost_bits": 0.0,
+      "perturbed_1bit_final_shannon_bits_per_macrocell": 32.092439,
+      "perturbed_1bit_reversal_hamming_divergence": 3147,
+      "perturbed_1bit_vacuum_chamber_particles": 49,
+      "pure_kernel_256x256_steps": 2000,
+      "pure_kernel_elapsed_ms": 8.3185,
+      "pure_kernel_gsites_per_sec": 15.756687,
+      "torus_height": 128,
+      "torus_width": 256,
+      "total_particles_conserved": 8258,
+      "unperturbed_final_shannon_bits_per_macrocell": 31.600932,
+      "unperturbed_reversal_hamming_error": 0,
+      "unperturbed_vacuum_chamber_particles": 0
+    },
+    "reversible_1d_10k_roundtrip": {
+      "backward_steps": 10000,
+      "elapsed_ms": 0.8627,
+      "empirical_lyapunov_bits_growth_per_step": 0.002398,
+      "forward_steps": 10000,
+      "initial_shannon_bits_per_macrocell": 7.350082,
+      "num_cells": 4096,
+      "peak_chaos_phase_hamming_from_initial": 4035,
+      "peak_chaos_shannon_bits_per_macrocell": 63.142133,
+      "perturbed_1bit_final_shannon_bits_per_macrocell": 63.326201,
+      "perturbed_1bit_reversal_hamming_divergence": 4065,
+      "phase_space_bits": 8192,
+      "roundtrip_hamming_bit_errors": 0,
+      "rule": 30,
+      "throughput_gcells_per_sec": 94.957691
+    }
+  },
+  "provenance": {
+    "generator": "finitum_automata_bench",
+    "hardware_tier": "local-cpu-swar64",
+    "lean_certificates": [
+      {
+        "module": "Finitum.Automata",
+        "theorem": "elementary_light_cone_bound",
+        "uses_classical_choice": false
+      },
+      {
+        "module": "Finitum.Automata",
+        "theorem": "second_order_step_bijective",
+        "uses_classical_choice": false
+      },
+      {
+        "module": "Finitum.Thermodynamics",
+        "theorem": "bijective_zero_landauer_erasure",
+        "uses_classical_choice": false
+      }
+    ],
+    "payload_sha256": "3f7ede30de685ca2dd8b79bebd0bcc566f890663e28eb1d0797618459d58b545",
+    "schema_version": "1.0"
+  }
+}
