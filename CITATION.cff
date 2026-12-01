@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this reversible cellular automata engine, please cite it using the metadata below."
+title: "Scientia Finita - Automata: Bitwise-Reversible 64-Bit Integer Lattice Gas and Discrete Loschmidt Echo"
+type: software
+authors:
+  - family-names: "Karadavut"
+    given-names: "Zuhal"
+    orcid: "https://orcid.org/0009-0008-0228-3282"
+    website: "https://zuhalsicimkaradavut.com"
+repository-code: "https://github.com/Scientia-finita/automata"
+url: "https://scientia-finita.github.io"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords:
+  - rust
+  - reversible-cellular-automata
+  - lattice-gas
+  - thermodynamics
+  - loschmidt-echo
+  - wasm

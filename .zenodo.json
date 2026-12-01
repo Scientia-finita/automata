@@ -1,0 +1,29 @@
+{
+  "title": "Scientia Finita - Automata: Bitwise-Reversible 64-Bit Integer Lattice Gas and Discrete Loschmidt Echo",
+  "description": "Zero-float Rust + WebAssembly 64-bit bit-packed Margolus Critique-Gas and HPP lattice-gas engine achieving 20.05 Gsites/s multi-core throughput, exact particle conservation, and bitwise microscopic reversibility (0 bit errors after 10,000 forward + 10,000 inverse steps) alongside emergent coarse-grained H-theorem relaxation.",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.0",
+  "publication_date": "2026-12-01",
+  "creators": [
+    {
+      "name": "Karadavut, Zuhal",
+      "orcid": "0009-0008-0228-3282"
+    }
+  ],
+  "keywords": [
+    "Rust",
+    "reversible cellular automata",
+    "lattice gas",
+    "Loschmidt echo",
+    "statistical mechanics",
+    "WebAssembly"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://scientia-finita.github.io",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}
