@@ -1,3 +1,6 @@
+// Copyright 2026 Zuhal Karadavut
+// SPDX-License-Identifier: Apache-2.0
+
 //! Word-parallel 64-cells-per-`u64` elementary cellular automata and causal light-cone analysis.
 
 use serde::{Deserialize, Serialize};

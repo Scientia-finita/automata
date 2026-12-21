@@ -1,10 +1,10 @@
 {
   "title": "Scientia Finita - Automata: Bitwise-Reversible 64-Bit Integer Lattice Gas and Discrete Loschmidt Echo",
-  "description": "Zero-float Rust + WebAssembly 64-bit bit-packed Margolus Critique-Gas and HPP lattice-gas engine achieving 20.05 Gsites/s multi-core throughput, exact particle conservation, and bitwise microscopic reversibility (0 bit errors after 10,000 forward + 10,000 inverse steps) alongside emergent coarse-grained H-theorem relaxation.",
+  "description": "Zero-float, zero-unsafe Rust 64-bit SWAR cellular automata and Toffoli-Margolus HPP lattice-gas engine achieving 182.11 Gcells/s on Rule 30 and 15.76 Gsites/s on 2D HppGas, demonstrating exact particle conservation, zero-bit-error microscopic time reversal across 10,000+ steps alongside emergent coarse-grained Boltzmann entropy growth, and exhaustive 16-bit Landauer bit-erasure heat accounting.",
   "upload_type": "software",
-  "license": "MIT",
-  "version": "1.0.0",
-  "publication_date": "2026-12-01",
+  "license": "Apache-2.0",
+  "version": "1.2.0",
+  "publication_date": "2026-12-21",
   "creators": [
     {
       "name": "Karadavut, Zuhal",
@@ -20,9 +20,14 @@
     "lattice gas",
     "Loschmidt echo",
     "statistical mechanics",
-    "WebAssembly"
+    "Landauer principle"
   ],
   "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24733979",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
     {
       "identifier": "https://scientia-finita.github.io",
       "relation": "isPartOf",

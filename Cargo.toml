@@ -1,8 +1,8 @@
 [package]
 name = "finitum-automata"
-version = "0.1.0"
+version = "1.2.0"
 edition = "2021"
-license = "MIT"
+license = "Apache-2.0"
 authors = ["Zuhal Karadavut <94466074+zuhalsicim@users.noreply.github.com>"]
 repository = "https://github.com/Scientia-finita/automata"
 description = "Bit-packed 64-cell-per-word elementary, second-order reversible, and Margolus block lattice-gas automata with exact finitary thermodynamics."

@@ -1,3 +1,6 @@
+// Copyright 2026 Zuhal Karadavut
+// SPDX-License-Identifier: Apache-2.0
+
 //! Pure safe Rust FIPS 180-4 SHA-256 digest for deterministic JSON artifact provenance.
 
 use std::fmt::Write as _;

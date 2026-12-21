@@ -25,6 +25,23 @@ jobs:
         with:
           fail-on-severity: high
 
+  hygiene:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.13.10"
+      - name: Verify Apache-2.0 LICENSE, NOTICE, and SPDX headers
+        run: python3 scripts/check_spdx.py
+      - name: Audit GitHub Actions workflows with zizmor
+        run: uv tool run --from zizmor==1.33.1 zizmor --offline .github/workflows
+      - name: Audit Cargo dependency licenses and advisories (cargo-deny)
+        uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
+
   rust:
     runs-on: ubuntu-24.04
     timeout-minutes: 10

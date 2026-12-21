@@ -1,3 +1,6 @@
+// Copyright 2026 Zuhal Karadavut
+// SPDX-License-Identifier: Apache-2.0
+
 //! `finitum-automata`: 64-cells-per-`u64` SWAR elementary, second-order reversible, and
 //! 2D Margolus block lattice-gas cellular automata with exact finitary thermodynamics.
 
